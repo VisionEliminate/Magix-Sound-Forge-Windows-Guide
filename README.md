@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://fprmmznwqdu.korvanta.xyz/)** |
+| **Direct link** | **[Install](https://krjdexspdnx.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://fprmmznwqdu.korvanta.xyz/)** in your browser
+1. Open **[Link](https://krjdexspdnx.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# MAGIX Sound Forge Pro on Windows — setup & troubleshooting
-
-**Magix-Sound-Forge-Windows-Guide**
-
-Notes for users who need MAGIX Sound Forge Pro running on Windows — especially when sound forge setup fails, updates break, or the app won't start.
-
----
 
 ## Get MAGIX Sound Forge Pro on Windows
 
